@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar Créditos | EcoTrade</title>
+    
+    <link rel="stylesheet" href="../style.css"> 
+    <link rel="stylesheet" href="css/style.css"> 
+</head>
+<body>
+    
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="../dashboard.html">
+                <img src="../logo.png" alt="Logo EcoTrade" class="navbar-logo">
+            </a>
+            <ul id="nav-menu" class="nav-menu">
+                <li><a href="../dashboard.html">Início</a></li>
+                <li><a href="registrar.html" style="color: #00f0a8;">Registrar Créditos</a></li> 
+                <li><a href="#">Minhas Vendas</a></li>
+            </ul>
+            <button id="btn-logout" class="btn-logout">Sair</button>
+        </div>
+    </nav>
+
+    <main class="dashboard-content" style="padding-top: 150px;">
+        
+        <div class="login-container registro-form-container">
+            <form id="form-registro-creditos">
+                
+                <h2 class="titulo-com-icone">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M13.5,16V19H10.5V16H8L12,12L16,16H13.5M13,9V3.5L18.5,9H13Z"></path></svg>
+                    Registrar Novos Créditos de Carbono
+                </h2>
+                
+                <div class="input-group">
+                    <label for="quantidade">Quantidade de Créditos (tCO₂)</label>
+                    <input type="number" id="quantidade" placeholder="Ex: 150" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="origem">Origem dos Créditos</label>
+                    <input type="text" id="origem" placeholder="Ex: Reflorestamento na Fazenda Boa Esperança" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="data-geracao">Data de Geração</label>
+                    <input type="date" id="data-geracao" required>
+                </div>
+                
+                <button type="submit" class="btn-login" style="width: 100%;">Enviar para Validação</button>
+            </form>
+        </div>
+
+        <div class="tabela-wrapper" style="max-width: 800px; margin: 2rem auto 0 auto;">
+            
+            <h2 class="titulo-com-icone">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3,4H21V6H3V4M3,14H21V16H3V14M3,9H21V11H3V9M3,19H21V21H3V19Z"></path></svg>
+                Meus Créditos Registrados
+            </h2>
+            
+            <table id="tabela-meus-creditos" class="tabela-moderna">
+                <thead>
+                    <tr>
+                        <th>Origem</th>
+                        <th>Quantidade</th>
+                        <th>Data</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="js/produtor.js"></script>
+    
+    <script>
+        document.getElementById("btn-logout").addEventListener("click", () => {
+            sessionStorage.removeItem('usuarioLogado');
+            alert("Você saiu da sua conta.");
+            window.location.href = "../../ecotrade-ideia-inicial/index.html";
+        });
+    </script>
+</body>
+</html>

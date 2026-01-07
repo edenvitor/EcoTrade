@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | EcoTrade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <nav class="navbar">
+        <div class="navbar-container">
+            <img src="logo.png" alt="Logo EcoTrade" class="navbar-logo">
+            <ul id="nav-menu" class="nav-menu">
+                </ul>
+            <button id="btn-logout" class="btn-logout">Sair</button>
+        </div>
+    </nav>
+
+    <header class="hero-section">
+        <div class="hero-text">
+            <h1 id="welcome-message"></h1>
+            <p>Gerencie seus créditos de carbono e acompanhe suas transações.</p>
+        </div>
+    </header>
+
+    <main class="dashboard-content">
+        <div class="dashboard-info">
+            <div class="info-card">
+                <h3>Seu Saldo de Créditos</h3>
+                <p id="saldo-creditos">--</p>
+            </div>
+            <div class="info-card">
+                <h3>Transações Recentes</h3>
+                <p id="transacoes-recentes">--</p>
+            </div>
+            <div class="info-card">
+                <h3>Perfil de Usuário</h3>
+                <p id="info-geral">--</p>
+            </div>
+        </div>
+
+        <div id="acoes-usuario" class="acoes-container">
+            </div>
+    </main>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

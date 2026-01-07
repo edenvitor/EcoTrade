@@ -1,0 +1,63 @@
+.registro-form-container {
+    max-width: 800px;  /* Sobrescreve o max-width de 400px do .login-container */
+    margin: 1rem auto; /* Centraliza o formulário */
+    background-color: transparent !important; /* Remove o fundo verde-escuro */
+    box-shadow: none !important; /* Remove a sombra */
+    padding: 0 !important; /* Remove o padding extra */
+}
+
+h2.titulo-com-icone {
+    color: #00cc88;
+    font-size: 1.8em;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.titulo-com-icone svg {
+    width: 28px;
+    height: 28px;
+    fill: #00cc88;
+}
+
+.tabela-moderna {
+    width: 100%;
+    border-collapse: collapse;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.tabela-moderna thead th {
+    background-color: #00cc88;
+    color: #1a1a1a;
+    padding: 15px 10px;
+    text-align: left;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.tabela-moderna tbody tr {
+    border-bottom: 1px solid #333;
+}
+
+.tabela-moderna tbody tr:nth-child(even) {
+    background-color: #242424;
+}
+.tabela-moderna tbody tr:nth-child(odd) {
+    background-color: #2c2c2c;
+}
+
+.tabela-moderna tbody td {
+    padding: 12px 10px;
+    text-align: left;
+    color: #e0e0e0;
+}
+
+.tabela-moderna tbody tr:hover {
+    background-color: #383838;
+}

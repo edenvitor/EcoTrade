@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validação | EcoTrade</title>
+    <link rel="stylesheet" href="../style.css"> 
+</head>
+<body>
+    
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="../dashboard.html">
+                <img src="../logo.png" alt="Logo EcoTrade" class="navbar-logo">
+            </a>
+            <ul id="nav-menu" class="nav-menu">
+                <li><a href="../dashboard.html">Início</a></li>
+                <li><a href="admin.html" style="color: #00f0a8;">Validar Créditos</a></li>
+                <li><a href="#">Gerenciar Usuários</a></li>
+            </ul>
+            <button id="btn-logout" class="btn-logout">Sair</button>
+        </div>
+    </nav>
+
+    <main class="dashboard-content" style="padding-top: 150px;">
+        
+        <div class="tabela-wrapper" style="max-width: 950px; margin: 0 auto;">
+            
+            <h2 class="titulo-com-icone">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19,3H5A2,2 0 0,0 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V5A2,2 0 0,0 19,3M19,19H5V5H19V19M13.96,10.29L11.21,13.83L9.25,11.47L6.5,15H17.5L13.96,10.29Z"></path></svg>
+                Créditos Pendentes de Validação
+            </h2>
+            
+            <table id="tabela-validacao" class="tabela-moderna">
+                <thead>
+                    <tr>
+                        <th>Produtor (Email)</th>
+                        <th>Origem</th>
+                        <th>Qtd.</th>
+                        <th>Data</th>
+                        <th style="width: 200px;">Ações</th> </tr>
+                </thead>
+                <tbody>
+                    </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="js/admin.js"></script>
+    
+    <script>
+        document.getElementById("btn-logout").addEventListener("click", () => {
+            sessionStorage.removeItem('usuarioLogado');
+            alert("Você saiu da sua conta.");
+            window.location.href = "../../ecotrade-ideia-inicial/index.html";
+        });
+    </script>
+</body>
+</html>
